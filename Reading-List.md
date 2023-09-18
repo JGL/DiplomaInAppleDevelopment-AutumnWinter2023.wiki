@@ -16,7 +16,7 @@ Later, we'll be working through the following SwiftUI tutorials from Apple:
 1. The [SwiftUI Concepts tutorial](https://developer.apple.com/tutorials/swiftui-concepts) from Apple. "Discover tips and techniques for building multiplatform apps with this set of conceptual articles and sample code".
 1. The [Introducing SwiftUI tutorial](https://developer.apple.com/tutorials/swiftui) from Apple. "SwiftUI is a modern way to declare user interfaces for any Apple platform. Create beautiful, dynamic apps faster than ever before".
 
-As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/) is a great resource, [downloadable here](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
+As always, [The Official Swift Book from Apple](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/) is a great resource, [downloadable here](https://books.apple.com/gb/book/the-swift-programming-language-swift-5-7/id881256329).
 
 ## Product One: Team App Design, User Experience Research and Rapid prototyping
 
