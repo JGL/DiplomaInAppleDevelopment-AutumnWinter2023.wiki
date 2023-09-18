@@ -8,7 +8,7 @@
 
 [Here is the Tutorial Schedule](Tutorial-Schedule).
 
-[Here are the people on this course](People).
+[Here are the People on this course](People).
 
 [A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 
