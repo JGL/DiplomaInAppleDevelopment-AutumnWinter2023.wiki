@@ -1,8 +1,110 @@
+# Tips on how to edit this page:
+
+[A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
+
+[A guide how to sign up for a free account at GitHub](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account).
+
+[An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
+
 # Teams (for Product One):
 
 TBC!
 
 # Individuals:
+
+## Iara Cardiera
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+## Eddie Cranmer
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+
+## Weronika Falinska
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+
+## Matilda Wise
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+
+## Amba Jackson
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+
+## Rianna Chambers
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+
+## Cynthia Ibeawuchi
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
+
+## Melody Hawes
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
 
 ## Joel Gethin Lewis 
 
