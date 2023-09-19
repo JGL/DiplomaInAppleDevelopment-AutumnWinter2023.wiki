@@ -4,19 +4,19 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 1 - Monday 2nd October 2023 (week 40 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
+1. 1030-1050: Iara Cardiera
+2. 1100-1120: Eddie Cranmer
+3. 1130-1150: Weronika Falinska
+4. 1200-1220: Matilda Wise
+5. 1230-1250: Amba Jackson
 
 ## Week 2 - Monday 9th October 2023 (week 41 of 52)
 
-1. 1030-1050: TBC
-2. 1100-1120: TBC
-3. 1130-1150: TBC
-4. 1200-1220: TBC
-5. 1230-1250: TBC
+1. 1030-1050: Rianna Chambers
+2. 1100-1120: Cynthia Ibeawuchi
+3. 1130-1150: Melody Hawes
+4. 1200-1220: Iara Cardiera
+5. 1230-1250: Eddie Cranmer
 
 ## Week 3 - Monday 16th October 2023 (week 42 of 52)
 
