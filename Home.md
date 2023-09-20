@@ -32,9 +32,9 @@
 
 ### Documentation
 
-[A Swift Tour](https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html) from the official [swift.org](https://www.swift.org) site. A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). A good book to download is [The official Swift Programming Language (Swift 5.7) guide from Apple](https://books.apple.com/us/book/the-swift-programming-language-swift-5-7/id881256329).
+The best place to start is ["A Swift Tour"](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/) from the official [swift.org](https://www.swift.org) site - A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [Swift.org]() has just had a new [Getting Started](https://www.swift.org/getting-started/) section added that has several tutorials and articles.
 
-[The Apple Developer Documentation homepage](https://developer.apple.com/documentation) - the place to find the latest official documentation, videos and sample code from Apple.
+A complete language reference is also available: [The Swift Programming Language (TSPL)](https://docs.swift.org/swift-book/) book is available in [multiple languages](https://www.swift.org/documentation/#translations).
 
 [The Apple Developer Video homepage](https://developer.apple.com/videos/) - over a decade of videos from Apple's annual WorldWide Developer's Conference (WWDC or dubdubs). So many brilliant videos and tutorials here.
 
