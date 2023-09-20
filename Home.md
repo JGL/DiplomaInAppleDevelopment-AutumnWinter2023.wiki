@@ -32,7 +32,7 @@
 
 ### Documentation
 
-The best place to start is ["A Swift Tour"](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/) from the official [swift.org](https://www.swift.org) site - A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [Swift.org]() has just had a new [Getting Started](https://www.swift.org/getting-started/) section added that has several tutorials and articles.
+The best place to start is ["A Swift Tour"](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/) from the official [swift.org](https://www.swift.org) site - A great introduction to the programming language that we are going to be using all year, [Swift](https://en.wikipedia.org/wiki/Swift_(programming_language)). [Swift.org](https://www.swift.org) has just had a new [Getting Started](https://www.swift.org/getting-started/) section added that has several tutorials and articles.
 
 A complete language reference is also available: [The Swift Programming Language (TSPL)](https://docs.swift.org/swift-book/) book is available in [multiple languages](https://www.swift.org/documentation/#translations).
 
