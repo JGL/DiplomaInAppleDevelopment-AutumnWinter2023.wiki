@@ -127,3 +127,14 @@ TBC!
 - Favourite book at the moment? [The Emotion Machine by Marvin Minsky from MIT Media Lab and MIT AI Lab](https://web.media.mit.edu/~minsky/Introduction.html)
 - Favourite artist at the moment: This is my favorite artwork recently [FOLI (there is no movement without rhythm)](https://youtu.be/lVPLIuBy9CY)
 - Favourite thing to do at the moment: Play drums and jam with lovely people 
+
+## Mick Grierson
+
+- aka [Drunken Desperado - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]
+- How to you want people to address you? Mick (He/Him)
+- How are you feeling today? Awesome
+- What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
+- Favourite song at the moment? Arirang by Laibach 
+- Favourite book at the moment? The Feeling of Life Itself by Christof Koch
+- Favourite artist at the moment: Electric Fire
+- Favourite thing to do at the moment: Jam, create and play 
