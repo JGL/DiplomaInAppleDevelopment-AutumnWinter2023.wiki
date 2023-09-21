@@ -130,7 +130,7 @@ TBC!
 
 ## Mick Grierson
 
-- aka [Drunken Desperado - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino]
+- aka Drunken Desperado - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino
 - How to you want people to address you? Mick (He/Him)
 - How are you feeling today? Awesome
 - What course are you doing at UAL? I'm Professor and Research Leader at CCI, and working on the Apple Diploma
