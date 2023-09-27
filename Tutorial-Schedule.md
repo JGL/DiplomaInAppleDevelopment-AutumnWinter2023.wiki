@@ -4,7 +4,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 
 ## Week 1 - Monday 2nd October 2023 (week 40 of 52)
 
-1. 1030-1050: Iara Cardiera
+1. 1030-1050: Iara Cardeira
 2. 1100-1120: Eddie Cranmer
 3. 1130-1150: Weronika Falinska
 4. 1200-1220: Matilda Wise
@@ -15,7 +15,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 1. 1030-1050: Rianna Chambers
 2. 1100-1120: Cynthia Ibeawuchi
 3. 1130-1150: Melody Hawes
-4. 1200-1220: Iara Cardiera
+4. 1200-1220: Iara Cardeira
 5. 1230-1250: Eddie Cranmer
 
 ## Week 3 - Monday 16th October 2023 (week 42 of 52)
