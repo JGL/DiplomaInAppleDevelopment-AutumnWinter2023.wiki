@@ -120,7 +120,7 @@ TBC!
 ## Xiaowan Yi 
 
 - aka [Mad Pupil - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php). (what can i say?)
-- How to you want people to address you? xiaowan (ciao one), she/her
+- How to you want people to address you? xiaowan (ciao one), she/they
 - How are you feeling today? ☕️💃☕️
 - What course are you doing at UAL? I'm the Associate Lecturer for ML One and Two units on the Diploma in Apple Development at the Creative Computing Institute
 - Favourite song at the moment? [Inspector Norse by Todd Terje](https://youtu.be/gHiqPG0526U)
