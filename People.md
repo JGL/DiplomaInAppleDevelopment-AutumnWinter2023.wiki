@@ -25,14 +25,14 @@ TBC!
 
 ## Eddie Cranmer
 
-- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? TBC
-- Favourite song at the moment? [TBC by TBC](TBC)
-- Favourite book at the moment? [TBC](TBC)
-- Favourite artist at the moment: [TBC](TBC)
-- Favourite thing to do at the moment: TBC
+- aka Wacko Wizard [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Eddie, he/him
+- How are you feeling today? Enthusiastic!
+- What course are you doing at UAL? Graphic Design @ Camberwell
+- Favourite song at the moment? [Glimpse Of Us x Pluto Projector](https://www.youtube.com/watch?v=EzlamTKsnKM&list=PLjSyQPuaLJ-AotJVjo95PPOUkhac3K4I_&index=3&ab_channel=Sam)
+- Favourite book at the moment? [Narcissus and Goldmund by Hermann Hesse](https://www.goodreads.com/book/show/5954.Narcissus_and_Goldmund)
+- Favourite artist at the moment: [Doron](https://www.instagram.com/doronstudio/)
+- Favourite thing to do at the moment: ⚽️
 
 
 ## Weronika Falinska
