@@ -21,7 +21,7 @@ TBC!
 - Favourite song at the moment? [This is Why by Paramore](https://www.youtube.com/watch?v=xIYJ7VaSxYY)
 - Favourite book at the moment? [Midnight Library by Matt Haig](https://www.goodreads.com/en/book/show/52578297)
 - Favourite artist at the moment: [Gabriel Moses](https://www.180studios.com/exhibitions-and-performances/gabriel-moses)
-- Favourite thing to do at the moment: Tuesday night football training
+- Favourite thing to do at the moment: [Watching youtube videos of dogs failing every test in their service dog exams](https://youtu.be/1cPKrVKI924?si=0XAXkh51fddsGHOI)
 
 ## Eddie Cranmer
 
