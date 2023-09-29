@@ -18,7 +18,7 @@ TBC!
 - How to you want people to address you? Iara (pronounced Yara) She/ Her
 - How are you feeling today? Feeling Rosey
 - What course are you doing at UAL? Graphic design at Camberwell
-- Favourite song at the moment? [This is Why by Paramore](https://www.youtube.com/watch?v=xIYJ7VaSxYY)
+- Favourite song at the moment? [I've been in Love by Jungle ft Channel Tres](Jungle - I've Been In Love feat. Channel Tres (Official Video))
 - Favourite book at the moment? [Midnight Library by Matt Haig](https://www.goodreads.com/en/book/show/52578297)
 - Favourite artist at the moment: [Gabriel Moses](https://www.180studios.com/exhibitions-and-performances/gabriel-moses)
 - Favourite thing to do at the moment: [Watching youtube videos of dogs failing every test in their service dog exams](https://youtu.be/1cPKrVKI924?si=0XAXkh51fddsGHOI)
