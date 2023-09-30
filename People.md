@@ -35,16 +35,16 @@ TBC!
 - Favourite thing to do at the moment: ⚽️
 
 
-## Weronika Falinska
+## Weronika E. Falinska
 
-- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? TBC
-- Favourite song at the moment? [TBC by TBC](TBC)
-- Favourite book at the moment? [TBC](TBC)
-- Favourite artist at the moment: [TBC](TBC)
-- Favourite thing to do at the moment: TBC
+- aka Insane Bastard [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Veronica 
+- How are you feeling today? error.
+- What course are you doing at UAL? Graphic Communication Design at CSM 
+- Favourite song at the moment? [Gaddar - Bloodywood](https://youtu.be/7iKjSCTxke8?si=Zgef3y2oGr_G3paG)
+- Favourite book at the moment? [Brainwashing The Science of Thought Control](https://en.m.wikipedia.org/wiki/Brainwashing:_The_Science_of_Thought_Control#:~:text=Brainwashing%3A%20The%20Science%20of%20Thought%20Control%20is%20a%202004%20popular,neuroscientist%20and%20physiologist%20Kathleen%20Taylor.)
+- Favourite artist at the moment: [Luigi Serafini and his Codex Seraphinianus](https://www.wired.com/2013/10/codex-seraphinianus-interview/)
+- Favourite thing to do at the moment: 💤
 
 
 ## Matilda Wise
