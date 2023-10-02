@@ -50,9 +50,9 @@ TBC!
 ## Matilda Wise
 
 - aka Vulgar Dominator [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? Matilda.
+- How to you want people to address you? Matilda, She/Her.
 - How are you feeling today? Overwhelmed in an exciting but nerve-racking way.
-- What course are you doing at UAL? Graphic Design.
+- What course are you doing at UAL? Graphic Design @ Camberwell
 - Favourite song at the moment? when you sleep - my bloody valentine https://www.youtube.com/watch?v=hcOhXThqh_0 
 - Favourite book at the moment? The Book On The Taboo Against Knowing Who You Are - Alan Watts https://www.amazon.co.uk/Book-Taboo-Against-Knowing-Who/dp/028563853X
 - Favourite artist at the moment: Not entirely sure.
