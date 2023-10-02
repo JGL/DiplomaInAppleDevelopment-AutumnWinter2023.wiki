@@ -90,7 +90,7 @@ TBC!
 - What course are you doing at UAL? PR
 - Favourite song at the moment? Flashing Lights [ https://www.youtube.com/watch?v=ila-hAUXR5U ]
 - Favourite book at the moment? Battle Royale (arguably the original Hunger Games or Death Note)
-- Favourite artist at the moment: I like a bunch of stuff depending on my mood but Cigarettes after sex and Lil Uzi Vert (his latest album is like a video-game sound track to me rn)
+- Favourite artist at the moment: Æmon Zeel [ https://www.instagram.com/zeel_freel/ ]
 - Favourite thing to do at the moment: Playing Zelda 
 
 ## Melody Hawes
