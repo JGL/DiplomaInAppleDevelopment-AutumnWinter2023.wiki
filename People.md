@@ -82,7 +82,6 @@ TBC!
 - Favourite artist at the moment: [TBC](TBC)
 - Favourite thing to do at the moment: TBC
 
-
 ## Cynthia Ibeawuchi
 
 - aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
@@ -94,7 +93,6 @@ TBC!
 - Favourite artist at the moment: [TBC](TBC)
 - Favourite thing to do at the moment: TBC
 
-
 ## Melody Hawes
 
 - aka Arrogant lansquenet [ - via the [Wu-Tang name generator] that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
@@ -105,6 +103,17 @@ TBC!
 - Favourite book at the moment? [Daisy darker by Alice feeney](https://www.amazon.co.uk/Daisy-Darker-Alice-Feeney/dp/1529089824/ref=pd_lpo_sccl_1/260-5503489-2870840?pd_rd_w=ccRKr&content-id=amzn1.sym.6ed16426-b38e-4362-a80a-afb4d687a1d2&pf_rd_p=6ed16426-b38e-4362-a80a-afb4d687a1d2&pf_rd_r=4RSGPZNT56HYBWSBPHSP&pd_rd_wg=GLzNF&pd_rd_r=2e439e8d-fa1d-4ccc-ba57-e60fbb17cad5&pd_rd_i=1529089824&psc=1)
 - Favourite artist at the moment: [Damien hurst, specifically his formaldehyde works](https://www.tate.org.uk/art/artworks/hirst-away-from-the-flock-ar00499)
 - Favourite thing to do at the moment: learning new tricks with uni / swimming
+
+## Paul Richardson
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
 
 ## Joel Gethin Lewis 
 
