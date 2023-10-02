@@ -77,7 +77,7 @@ TBC!
 - How to you want people to address you? Ri/Rianna (she/her)
 - How are you feeling today? chill 
 - What course are you doing at UAL? Illustration and Visual Media @LCC
-- Favourite song at the moment? Hey by Luci4 (I can't really choose one)
+- Favourite song at the moment? [Hey by Luci4](https://www.youtube.com/watch?v=fwX4W6KilFQ) (I can't really choose one)
 - Favourite book at the moment? not sure tbh 
 - Favourite artist at the moment: [Nabetse Zitro](https://nabetsezitro.com/)and [Kris Anka](https://twitter.com/kristaferanka?lang=en)
 - Favourite thing to do at the moment: drawing spider-man fanart 🕷️
