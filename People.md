@@ -50,13 +50,13 @@ TBC!
 ## Matilda Wise
 
 - aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? TBC
-- Favourite song at the moment? [TBC by TBC](TBC)
-- Favourite book at the moment? [TBC](TBC)
-- Favourite artist at the moment: [TBC](TBC)
-- Favourite thing to do at the moment: TBC
+- How to you want people to address you? Matilda.
+- How are you feeling today? Overwhelmed in an exciting but nerve-racking way.
+- What course are you doing at UAL? Graphic Design.
+- Favourite song at the moment? when you sleep by my bloody valentine.
+- Favourite book at the moment? The Book On The Taboo Against Knowing Who You Are - Alan Watts
+- Favourite artist at the moment: Not entirely sure.
+- Favourite thing to do at the moment: Honestly... tidy the kitchen.
 
 
 ## Amba Jackson
