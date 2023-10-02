@@ -84,14 +84,14 @@ TBC!
 
 ## Cynthia Ibeawuchi
 
-- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-- How to you want people to address you? TBC
-- How are you feeling today? TBC
-- What course are you doing at UAL? TBC
-- Favourite song at the moment? [TBC by TBC](TBC)
-- Favourite book at the moment? [TBC](TBC)
-- Favourite artist at the moment: [TBC](TBC)
-- Favourite thing to do at the moment: TBC
+- aka Shriekin Swami [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Cynthia
+- How are you feeling today? 😎
+- What course are you doing at UAL? PR
+- Favourite song at the moment? Flashing Lights [ https://www.youtube.com/watch?v=ila-hAUXR5U ]
+- Favourite book at the moment? Battle Royale (arguably the original Hunger Games or Death Note)
+- Favourite artist at the moment: I like a bunch of stuff depending on my mood but Cigarettes after sex and Lil Uzi Vert (his latest album is like a video-game sound track to me rn)
+- Favourite thing to do at the moment: Playing Zelda 
 
 ## Melody Hawes
 
