@@ -89,7 +89,7 @@ TBC!
 - How are you feeling today? 😎
 - What course are you doing at UAL? PR
 - Favourite song at the moment? Flashing Lights [ https://www.youtube.com/watch?v=ila-hAUXR5U ]
-- Favourite book at the moment? Battle Royale (arguably the original Hunger Games or Death Note)
+- Favourite book at the moment? Battle Royale (arguably the original Hunger Games)
 - Favourite artist at the moment: Æmon Zeel [ https://www.instagram.com/zeel_freel/ ]
 - Favourite thing to do at the moment: Playing Zelda 
 
