@@ -115,6 +115,17 @@ TBC!
 - Favourite artist at the moment: [TBC](TBC)
 - Favourite thing to do at the moment: TBC
 
+## Moritz Ryser
+
+- aka ? [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? TBC
+- How are you feeling today? TBC
+- What course are you doing at UAL? TBC
+- Favourite song at the moment? [TBC by TBC](TBC)
+- Favourite book at the moment? [TBC](TBC)
+- Favourite artist at the moment: [TBC](TBC)
+- Favourite thing to do at the moment: TBC
+
 ## Joel Gethin Lewis 
 
 - aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
