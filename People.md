@@ -87,7 +87,7 @@ TBC!
 - aka Shriekin Swami [ - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Cynthia
 - How are you feeling today? 😎
-- What course are you doing at UAL? PR
+- What course are you doing at UAL? PR at LCC
 - Favourite song at the moment? Flashing Lights by Kanye
 - Favourite book at the moment? Battle Royale (arguably the original Hunger Games)
 - Favourite artist at the moment: Æmon Zeel [ https://www.instagram.com/zeel_freel/ ]
