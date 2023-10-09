@@ -94,7 +94,7 @@ No tutorials this week, Joel attending Apple conference.
 4. 1200-1220: Matilda Wise
 5. 1230-1250: Amba Jackson
 
-## Week 13 - Monday 15th January 2024 (week 3 of 52)
+## Week 13 - Monday 22nd January 2024 (week 4 of 52)
 
 1. 1030-1050: Rianna Chambers
 2. 1100-1120: Cynthia Ibeawuchi
@@ -102,18 +102,10 @@ No tutorials this week, Joel attending Apple conference.
 4. 1200-1220: Paul Richardson
 5. 1230-1250: Moritz Ryser
 
-## Week 14 - Monday 22nd January 2024 (week 4 of 52)
+## Week 14 - Monday 29th January 2024 (week 5 of 52)
 
 1. 1030-1050: Iara Cardeira
 2. 1100-1120: Eddie Cranmer
 3. 1130-1150: Weronika Falinska
 4. 1200-1220: Matilda Wise
 5. 1230-1250: Amba Jackson
-
-## Week 15 - Monday 29th January 2024 (week 5 of 52)
-
-1. 1030-1050: Rianna Chambers
-2. 1100-1120: Cynthia Ibeawuchi
-3. 1130-1150: Melody Hawes
-4. 1200-1220: Paul Richardson
-5. 1230-1250: Moritz Ryser
