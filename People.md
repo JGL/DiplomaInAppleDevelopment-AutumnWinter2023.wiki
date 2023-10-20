@@ -10,7 +10,7 @@
 
 1. Team One: Eddie, Moritz and Melody
 2. Team Two: Iara, Rianna, Amba and Matilda
-3. Team Three: Weronika, Cynthia and Paul
+3. 🍄 Nefarious Fungi 🍄 Team Three: Weronika, Cynthia and Paul
 
 # Individuals:
 
