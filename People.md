@@ -8,7 +8,9 @@
 
 # Teams (for Product One):
 
-TBC!
+Team One: Eddie, Moritz and Melody
+Team Two: Iara, Rianna, Amba and Matilda
+Team Three: Weronika, Cynthia and Paul
 
 # Individuals:
 
