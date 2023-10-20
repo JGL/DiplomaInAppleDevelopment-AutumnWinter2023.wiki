@@ -8,9 +8,9 @@
 
 # Teams (for Product One):
 
-Team One: Eddie, Moritz and Melody
-Team Two: Iara, Rianna, Amba and Matilda
-Team Three: Weronika, Cynthia and Paul
+1. Team One: Eddie, Moritz and Melody
+2. Team Two: Iara, Rianna, Amba and Matilda
+3. Team Three: Weronika, Cynthia and Paul
 
 # Individuals:
 
