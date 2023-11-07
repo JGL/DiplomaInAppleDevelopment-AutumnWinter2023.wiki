@@ -9,7 +9,7 @@
 # Teams (for Product One):
 
 1. Profound Criminals: Eddie, Moritz and Melody
-2. Team Two: Iara, Rianna, Amba and Matilda
+2. Team NoName: Iara, Rianna, Amba and Matilda
 3. 🍄 Nefarious Fungi 🍄 Team Three: Weronika, Cynthia and Paul
 
 # Individuals:
