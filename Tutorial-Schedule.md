@@ -100,8 +100,8 @@ No tutorials this week, Joel overseas.
 
 ## Week 14 - Monday 29th January 2024 (week 5 of 52)
 
-1. 1030-1050: Iara Cardeira
-2. 1100-1120: Eddie Cranmer
-3. 1130-1150: Weronika Falinska
-4. 1200-1220: Matilda Wise
-5. 1230-1250: Amba Jackson
+1. 1030-1050: Rianna Chambers
+2. 1100-1120: Cynthia Ibeawuchi
+3. 1130-1150: Melody Hawes
+4. 1200-1220: Paul Richardson
+5. 1230-1250: Moritz Ryser
